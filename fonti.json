@@ -1,0 +1,56 @@
+[
+  {
+    "id": "lottoced",
+    "nome": "LottoCED",
+    "attiva": true,
+    "urls": [
+      "https://www.lottoced.it/estrazioni-lotto/"
+    ],
+    "selettore": ""
+  },
+  {
+    "id": "xamig",
+    "nome": "Xamig",
+    "attiva": true,
+    "urls": [
+      "https://www.xamig.com/lotto/estrazioni"
+    ],
+    "selettore": ""
+  },
+  {
+    "id": "lottomatica",
+    "nome": "Lottomatica Italia",
+    "attiva": true,
+    "urls": [
+      "https://www.lottomaticaitalia.it/gioco/lotto/estrazioni-e-vincite/estrazioni-lotto.html"
+    ],
+    "selettore": ""
+  },
+  {
+    "id": "estrazionilotto",
+    "nome": "EstrazioniLotto",
+    "attiva": true,
+    "urls": [
+      "https://www.estrazionilotto.it/"
+    ],
+    "selettore": ""
+  },
+  {
+    "id": "superenalotto",
+    "nome": "SuperEnalotto.com",
+    "attiva": true,
+    "urls": [
+      "https://www.superenalotto.com/lotto/estrazioni"
+    ],
+    "selettore": ""
+  },
+  {
+    "id": "adm",
+    "nome": "ADM (Dogane e Monopoli)",
+    "attiva": false,
+    "urls": [
+      "https://www.adm.gov.it/portale/monopoli/giochi/gioco-del-lotto/estrazioni"
+    ],
+    "selettore": ""
+  }
+]
